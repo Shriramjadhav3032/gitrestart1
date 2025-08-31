@@ -3,3 +3,6 @@ console.log(val);
 
 let str = "ram";
 console.log(str);
+
+const login = "Login page added";
+console.log(login);
