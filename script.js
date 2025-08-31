@@ -9,3 +9,5 @@ console.log(login);
 
 const footer = "Added a footer";
 console.log(footer);
+const payment = "Integrated a payment gateway";
+console.log(payment);
